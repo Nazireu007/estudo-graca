@@ -394,6 +394,78 @@
       font-weight: 760;
     }
 
+    .theology-grid {
+      display: grid;
+      grid-template-columns: repeat(3, minmax(0, 1fr));
+      gap: 1rem;
+      margin-top: 0.45rem;
+    }
+
+    .theology-card {
+      min-height: 12rem;
+      padding: 1.25rem;
+      border: 1px solid rgba(255, 250, 240, 0.16);
+      background: rgba(255, 250, 240, 0.08);
+      box-shadow: 0 18px 54px var(--shadow);
+    }
+
+    .theology-card b {
+      display: block;
+      color: var(--gold);
+      font-size: 1rem;
+      margin-bottom: 0.7rem;
+      text-transform: uppercase;
+    }
+
+    .theology-card span {
+      display: block;
+      color: var(--paper);
+      font-size: 1.18rem;
+      line-height: 1.32;
+      font-weight: 720;
+    }
+
+    .doctrine-flow {
+      display: grid;
+      grid-template-columns: repeat(4, minmax(0, 1fr));
+      gap: 0.85rem;
+      margin-top: 0.35rem;
+    }
+
+    .doctrine-step {
+      min-height: 10.2rem;
+      padding: 1.1rem;
+      border-top: 0.22rem solid var(--gold);
+      background: rgba(255, 250, 240, 0.08);
+      box-shadow: 0 18px 48px var(--shadow);
+    }
+
+    .doctrine-step b {
+      display: block;
+      color: var(--gold);
+      font-size: 0.9rem;
+      margin-bottom: 0.65rem;
+      text-transform: uppercase;
+    }
+
+    .doctrine-step span {
+      color: var(--paper);
+      font-size: 1.12rem;
+      line-height: 1.28;
+      font-weight: 760;
+    }
+
+    .deep-note {
+      max-width: 960px;
+      padding: 1.15rem 1.25rem;
+      border-left: 0.28rem solid var(--gold);
+      background: rgba(255, 250, 240, 0.08);
+      color: var(--paper);
+      font-size: 1.32rem;
+      line-height: 1.42;
+      font-weight: 740;
+    }
+
     .call-grid {
       display: grid;
       grid-template-columns: repeat(3, minmax(0, 1fr));
@@ -588,8 +660,9 @@
 
     .verse-stack {
       display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
       gap: 0.9rem;
-      max-width: 820px;
+      max-width: 100%;
     }
 
     .verse {
@@ -608,7 +681,7 @@
 
     .verse span {
       color: var(--paper);
-      font-size: 1.45rem;
+      font-size: 1.28rem;
       line-height: 1.25;
       font-weight: 780;
     }
@@ -644,6 +717,9 @@
       .contrast,
       .steps,
       .storyline,
+      .theology-grid,
+      .doctrine-flow,
+      .verse-stack,
       .call-grid,
       .marks {
         grid-template-columns: 1fr;
@@ -820,11 +896,14 @@
     <section class="slide" data-title="Textos Base" data-notes="Mostre que a mensagem nasce da Escritura. Não precisa ler tudo agora; anuncie os textos e diga que eles vão sustentar a caminhada da mensagem.">
       <div class="slide-inner">
         <span class="eyebrow">Textos base</span>
-        <h2>Três portas para entender a graça.</h2>
+        <h2>Seis portas bíblicas para entender a graça.</h2>
         <div class="verse-stack">
           <div class="verse"><b>Efésios 2:8-9</b><span>Salvação pela graça, mediante a fé, sem espaço para vanglória.</span></div>
           <div class="verse"><b>Romanos 5:8</b><span>Deus nos amou quando ainda estávamos no pior lugar.</span></div>
           <div class="verse"><b>Lucas 15</b><span>O Pai corre para restaurar o filho que voltou sem mérito.</span></div>
+          <div class="verse"><b>João 1:14-17</b><span>Em Cristo, a graça não é conceito: ela ganhou rosto, carne e presença.</span></div>
+          <div class="verse"><b>Tito 2:11-14</b><span>A graça salva e também educa o coração para uma nova vida.</span></div>
+          <div class="verse"><b>2 Coríntios 12:9</b><span>A graça sustenta quando a fraqueza continua sendo sentida.</span></div>
         </div>
       </div>
     </section>
@@ -841,6 +920,57 @@
       <div class="slide-inner">
         <span class="eyebrow">Boa notícia</span>
         <p class="big-line">A única razão de você ainda estar de pé é <strong>a graça.</strong></p>
+      </div>
+    </section>
+
+    <section class="slide" data-title="Mapa Bíblico da Graça" data-notes="Aprofunde sem perder a simplicidade: graça não começa em Efésios nem termina no apelo. Ela atravessa toda a história bíblica, da criação à nova criação.">
+      <div class="slide-inner">
+        <span class="eyebrow">Mapa bíblico</span>
+        <h2>A graça é o fio dourado da história da redenção.</h2>
+        <div class="theology-grid">
+          <div class="theology-card"><b>Criação</b><span>Antes de qualquer mérito humano, Deus dá vida, ordem, vocação e comunhão.</span></div>
+          <div class="theology-card"><b>Queda</b><span>Quando o homem se esconde, Deus procura, confronta e promete redenção.</span></div>
+          <div class="theology-card"><b>Aliança</b><span>Deus escolhe, preserva e conduz um povo por fidelidade ao seu próprio nome.</span></div>
+          <div class="theology-card"><b>Encarnação</b><span>Em Jesus, a graça deixa de ser apenas anunciada e passa a ser vista.</span></div>
+          <div class="theology-card"><b>Cruz</b><span>A graça não nega a justiça; ela satisfaz a justiça em Cristo.</span></div>
+          <div class="theology-card"><b>Nova criação</b><span>A graça não apenas perdoa culpados; ela refaz pessoas, famílias e futuro.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide split" data-title="Graça no Antigo Testamento" data-notes="Mostre que o Deus da graça não aparece apenas no Novo Testamento. A Bíblia inteira revela um Deus que se inclina, favorece, pactua e permanece fiel.">
+      <div class="slide-inner">
+        <div>
+          <span class="eyebrow">Antigo Testamento</span>
+          <h2>Antes de <strong>cháris</strong>, já havia o Deus que favorece e permanece fiel.</h2>
+          <p class="lead">A graça aparece como favor que se inclina ao necessitado e amor leal que sustenta a aliança.</p>
+        </div>
+        <div class="word-card">
+          <div class="greek">חֵן</div>
+          <div class="translit">chen · favor</div>
+          <div class="translit">חֶסֶד · hesed · amor leal</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" data-title="Graça Trinitária" data-notes="Aqui a mensagem fica teologicamente mais rica. A graça não é uma força solta; é o Deus triúno salvando: o Pai planeja, o Filho realiza, o Espírito aplica.">
+      <div class="slide-inner">
+        <span class="eyebrow">Teologia</span>
+        <h2>A graça é profundamente <strong>trinitária.</strong></h2>
+        <div class="theology-grid">
+          <div class="theology-card"><b>O Pai é a fonte</b><span>Ele ama, escolhe, envia e recebe filhos de volta para casa.</span></div>
+          <div class="theology-card"><b>O Filho é o fundamento</b><span>Ele assume nossa culpa, cumpre a justiça e abre o caminho.</span></div>
+          <div class="theology-card"><b>O Espírito é a aplicação</b><span>Ele convence, vivifica, sela, santifica e sustenta até o fim.</span></div>
+        </div>
+        <p class="deep-note">Graça não é Deus relaxando sua santidade. É Deus vindo pessoalmente nos salvar sem violar quem Ele é.</p>
+      </div>
+    </section>
+
+    <section class="slide center" data-title="A Condição Humana" data-notes="Este é o diagnóstico. Não fale como acusador distante; fale como alguém incluído na mesma necessidade. Só entende graça quem abandona a ilusão de autossalvação.">
+      <div class="slide-inner">
+        <span class="eyebrow">Diagnóstico</span>
+        <p class="big-line">A graça só é escandalosa quando a gente entende <strong>a gravidade do pecado.</strong></p>
+        <p class="lead">O pecado não nos deixou apenas feridos. Ele nos deixou culpados, escravizados e espiritualmente incapazes de voltar por conta própria.</p>
       </div>
     </section>
 
@@ -896,6 +1026,39 @@
       </div>
     </section>
 
+    <section class="slide" data-title="União com Cristo" data-notes="Aprofunde o evangelho: Deus não apenas entrega coisas ao pecador; Ele une o pecador a Cristo. Tudo que recebemos da graça vem dessa união com o Filho.">
+      <div class="slide-inner">
+        <span class="eyebrow">Centro da salvação</span>
+        <h2>A graça não entrega apenas benefícios. Ela nos une a <strong>Cristo.</strong></h2>
+        <div class="doctrine-flow">
+          <div class="doctrine-step"><b>Nele</b><span>Somos perdoados sem fingir que não houve culpa.</span></div>
+          <div class="doctrine-step"><b>Nele</b><span>Somos aceitos sem precisar fabricar justiça própria.</span></div>
+          <div class="doctrine-step"><b>Nele</b><span>Somos feitos filhos, não apenas servos tolerados.</span></div>
+          <div class="doctrine-step"><b>Nele</b><span>Somos transformados pela vida que vem do próprio Cristo.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" data-title="Obras da Graça" data-notes="Esta é uma das partes mais teológicas e mais pastorais. Diferencie os efeitos da graça: Deus declara justo, recebe como filho e começa a formar Cristo em nós.">
+      <div class="slide-inner">
+        <span class="eyebrow">Obras da graça</span>
+        <h2>A mesma graça que salva também reposiciona e transforma.</h2>
+        <div class="theology-grid">
+          <div class="theology-card"><b>Justificação</b><span>Deus declara justo o pecador que crê, por causa da obra de Cristo, não por mérito próprio.</span></div>
+          <div class="theology-card"><b>Adoção</b><span>Deus não apenas cancela a dívida; Ele nos recebe à mesa como filhos amados.</span></div>
+          <div class="theology-card"><b>Santificação</b><span>Deus não apenas muda nosso status; Ele começa a mudar nossos desejos, passos e frutos.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide center" data-title="Graça e Obras" data-notes="Use esta frase para curar duas doenças: orgulho religioso e libertinagem. Obras não compram salvação, mas uma salvação real produz obras.">
+      <div class="slide-inner">
+        <span class="eyebrow">Equilíbrio bíblico</span>
+        <p class="big-line">As obras não são a raiz da salvação. <strong>São o fruto da graça.</strong></p>
+        <p class="lead">A graça exclui a vanglória, mas não exclui a obediência. Ela destrona o mérito e inaugura uma nova vida.</p>
+      </div>
+    </section>
+
     <section class="slide" data-title="O Escândalo" data-notes="Este é o clímax emocional. Conte Lucas 15 como cena, não como tópico. Fale do cheiro, da vergonha, do ensaio do discurso e da surpresa do abraço.">
       <div class="slide-inner">
         <span class="eyebrow">4. O escândalo da graça</span>
@@ -917,6 +1080,21 @@
       </div>
     </section>
 
+    <section class="slide" data-title="Dimensões da Graça" data-notes="Este slide amplia a visão da igreja. A graça não é só a porta de entrada da vida cristã; é o chão, o ar e o destino de toda a caminhada com Deus.">
+      <div class="slide-inner">
+        <span class="eyebrow">Dimensões</span>
+        <h2>A graça alcança a vida inteira.</h2>
+        <div class="theology-grid">
+          <div class="theology-card"><b>Graça comum</b><span>Deus sustenta a criação, dá dons, preserva vida e restringe o mal.</span></div>
+          <div class="theology-card"><b>Graça salvadora</b><span>Deus chama pecadores a Cristo e concede perdão, fé e reconciliação.</span></div>
+          <div class="theology-card"><b>Graça santificadora</b><span>Deus educa o coração para dizer não ao pecado e sim à piedade.</span></div>
+          <div class="theology-card"><b>Graça sustentadora</b><span>Deus fortalece o fraco e manifesta poder no lugar da insuficiência.</span></div>
+          <div class="theology-card"><b>Graça restauradora</b><span>Deus levanta quem caiu, cura o quebrado e reorienta a história.</span></div>
+          <div class="theology-card"><b>Graça futura</b><span>Deus completará o que começou, até Cristo ser formado plenamente em nós.</span></div>
+        </div>
+      </div>
+    </section>
+
     <section class="slide" data-title="Graça Transforma" data-notes="Depois do consolo, traga responsabilidade. Graça não é licença para pecar; é poder para mudar. O fruto da graça é transformação, não acomodação.">
       <div class="slide-inner">
         <span class="eyebrow">5. Graça transforma</span>
@@ -925,6 +1103,23 @@
           <div class="step"><small>Não por medo</small><span>O medo pode conter por um tempo.</span></div>
           <div class="step"><small>Mas por amor</small><span>A graça muda o desejo, não só o comportamento.</span></div>
           <div class="step"><small>Pela cruz</small><span>Quem entende o preço da cruz perde o gosto pelo pecado.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="slide" data-title="Graça Barata" data-notes="Agora proteja a mensagem de um erro comum. Graça bíblica consola o pecador arrependido, mas não negocia paz com o pecado amado e protegido.">
+      <div class="slide-inner">
+        <span class="eyebrow">Alerta pastoral</span>
+        <h2>Graça não é permissão para continuar longe. É poder para voltar para casa.</h2>
+        <div class="contrast">
+          <div class="contrast-block danger">
+            <h3>Graça barata</h3>
+            <p>Quer perdão sem arrependimento, consolo sem cruz e promessa sem Senhorio.</p>
+          </div>
+          <div class="contrast-block grace">
+            <h3>Graça bíblica</h3>
+            <p>Perdoa o culpado, abraça o quebrado e forma nele uma nova obediência.</p>
+          </div>
         </div>
       </div>
     </section>
@@ -977,7 +1172,7 @@
 
   <nav class="controls" aria-label="Controles da apresentação">
     <div class="status" aria-hidden="true">
-      <span class="counter" id="counter">1 / 19</span>
+      <span class="counter" id="counter">1 / 28</span>
       <div class="progress"><span id="progress"></span></div>
     </div>
     <button type="button" id="prev" aria-label="Slide anterior" title="Slide anterior">
